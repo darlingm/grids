@@ -375,9 +375,8 @@ function createTable(data) {
 }
 
 function writeMainTable(str) {
-    fs.readFile("README-header.md", (err, data) => {
-        fs.writeFile("README.md", data + "\n\n" + str);
-    });
+    let data = fs.readFileSync("README-header.md", "utf8");
+    fs.writeFileSync("README.md", data + "\n\n" + str, "utf8");
 }
 
 function createTables(grids) {
@@ -386,7 +385,7 @@ function createTables(grids) {
             grid.info.repository = getRepository(grid.info.repository);
     });
 
-    fs.writeFile("public/data.json", JSON.stringify(grids));
+    fs.writeFileSync("public/data.json", JSON.stringify(grids), "utf8");
 
     writeMainTable(createTable(grids));
 
@@ -394,7 +393,7 @@ function createTables(grids) {
         for (let j = i + 1; j < grids.length; j++) {
             let data = [grids[i], grids[j]];
             let name = grids[i].info.name + "." + grids[j].info.name;
-            fs.writeFile("differences/" + name + ".md", createTable(data));
+            fs.writeFileSync("differences/" + name + ".md", createTable(data), "utf8");
         }
 }
 
