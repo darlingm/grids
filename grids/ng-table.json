@@ -10,7 +10,7 @@
         "license": "BSD-3-Clause",
         "repository": "esvit/ng-table",
         "website": {
-            "link": "https://github.com/esvit/ng-table",
+            "link": "https://esvit.github.io/ng-table/api-docs/index.html",
             "demo": "https://github.com/esvit/ng-table/blob/master/demo-site/index.html"
         },
         "price": "Free",
