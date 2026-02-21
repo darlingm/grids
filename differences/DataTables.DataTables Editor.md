@@ -4,15 +4,16 @@
 |**Description**|Tables plug-in||
 |**License**|MIT|[License](https://editor.datatables.net/license/)|
 |**Price**|Free|$119+|
-|**Repository**|[Repository](https://github.com/DataTables/DataTables)||
-|**Stars**|6,925 :star:||
 |**Themes**|Default, Custom|Bootstrap, Foundation, Semantic UI, jQuery UI, Custom|
 |**Website**|[Website](https://datatables.net/)|[Website](https://editor.datatables.net/)|
 |**Demo**|[Demo](https://datatables.net/examples/index)|[Demo](https://editor.datatables.net/examples/index)|
 |**-**|||
 |**General**|||
+|**Virtual Pagination**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://datatables.net/extensions/scroller/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Rows**|||
+|**Rows Grouping**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://datatables.net/extensions/rowgroup/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Virtualization**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://datatables.net/extensions/scroller/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Columns**|||
 |**-**|||

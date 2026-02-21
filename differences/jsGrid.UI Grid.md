@@ -4,8 +4,6 @@
 |**Last Editor**|[tabalinas](https://github.com/tabalinas) (Creator)|[AmitMY](https://github.com/AmitMY) (User)|
 |**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
 |**Description**|Lightweight Data Grid Plugin|A Data Grid|
-|**Repository**|[Repository](https://github.com/tabalinas/jsgrid)|[Repository](https://github.com/angular-ui/ui-grid)|
-|**Stars**|1,475 :star:|5,406 :star:|
 |**Themes**|Default, Custom|Custom|
 |**Website**|[Website](http://js-grid.com/)|[Website](http://ui-grid.info/)|
 |**Demo**|[Demo](http://js-grid.com/demos)|[Demo](http://ui-grid.info/)|
@@ -20,16 +18,16 @@
 |**Dynamic Row Height**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Columns**|||
-|**Filters**|![red](http://placehold.it/23/f03c15/000000?text=+)|Text, Number, Set, Custom|
+|**Filters**|Text, Number, Custom|Text, Number, Set, Custom|
 |**Pinning**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/203_pinning)|
 |**Reordering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Resizing**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/204_column_resizing)|
+|**Column Menu**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Aggregation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Sum, Average, Min, Max, Custom|
 |**Header Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Cells**|||
 |**Formula Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Inline Editing**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/201_editable)|
 |**Custom styling**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Keyboard Navigation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Arrows, Enter, Tab, Page|
 |**-**|||

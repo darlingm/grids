@@ -1,16 +1,14 @@
 |**/**|FancyGrid|jqxGrid|
 |-----|---------|-------|
-|**Logo**|![Logo](http://www.fancygrid.com/img/logo.png)|![Logo](http://www.jqwidgets.com/wp-content/design/i/logo-jqwidgets.svg)|
+|**Logo**|![Logo](https://fancygrid.com/img/logo.png)|![Logo](http://www.jqwidgets.com/wp-content/design/i/logo-jqwidgets.svg)|
 |**Last Editor**|[NickThomson1977](https://github.com/NickThomson1977) (FancyGrid CEO)|[vvidolov](https://github.com/vvidolov) (JQWidgets Sales)|
-|**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png)|
+|**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|
 |**Description**|JavaScript Grid Library|Advanced Data Grid |
-|**License**|[License](http://fancygrid.com/buy/)|[License](https://www.jqwidgets.com/license/)|
+|**License**|[License](https://fancygrid.com/pricing/)|[License](https://www.jqwidgets.com/license/)|
 |**Price**|Free/$549+|[Price]( https://www.jqwidgets.com/license/)|
-|**Repository**|[Repository](https://github.com/FancyGrid/FancyGrid)|[Repository](https://github.com/jqwidgets/jQWidgets)|
-|**Stars**|180 :star:|266 :star:|
 |**Themes**|Blue, Dark, Bootstrap, Gray, Sand, Default|More than 20, including theme builder|
-|**Website**|[Website](http://www.fancygrid.com/)|[Website](https://www.jqwidgets.com/)|
-|**Demo**|[Demo](http://www.fancygrid.com/gallery/)|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|
+|**Website**|[Website](https://fancygrid.com/)|[Website](https://www.jqwidgets.com/)|
+|**Demo**|[Demo](https://fancygrid.com/gallery/)|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|
 |**-**|||
 |**General**|||
 |**Print Mode**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/printing.htm)|

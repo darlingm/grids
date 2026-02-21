@@ -2,12 +2,10 @@
 |-----|-------|-------|
 |**Logo**|![Logo](http://www.jqwidgets.com/wp-content/design/i/logo-jqwidgets.svg)||
 |**Last Editor**|[vvidolov](https://github.com/vvidolov) (JQWidgets Sales)|[AmitMY](https://github.com/AmitMY) (User)|
-|**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
+|**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
 |**Description**|Advanced Data Grid |A Data Grid|
 |**License**|[License](https://www.jqwidgets.com/license/)|MIT|
 |**Price**|[Price]( https://www.jqwidgets.com/license/)|Free|
-|**Repository**|[Repository](https://github.com/jqwidgets/jQWidgets)|[Repository](https://github.com/angular-ui/ui-grid)|
-|**Stars**|266 :star:|5,406 :star:|
 |**Themes**|More than 20, including theme builder|Custom|
 |**Website**|[Website](https://www.jqwidgets.com/)|[Website](http://ui-grid.info/)|
 |**Demo**|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|[Demo](http://ui-grid.info/)|
@@ -28,10 +26,10 @@
 |**Filters**|Text, Number, Date, Custom|Text, Number, Set, Custom|
 |**Header Grouping**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/grouping.htm)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Selection**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Column Menu**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Aggregation**|Sum, Average, Min, Max, First, Last, Custom|Sum, Average, Min, Max, Custom|
 |**-**|||
 |**Cells**|||
+|**Custom Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Custom styling**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/gridcellclass.htm)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Clipboard**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Keyboard Navigation**|Arrows, Enter, Tab, Page, Home|Arrows, Enter, Tab, Page|

@@ -5,24 +5,25 @@
 |**Description**||Simple table with sorting and filtering|
 |**License**|[License](https://editor.datatables.net/license/)|BSD-3-Clause|
 |**Price**|$119+|Free|
-|**Repository**||[Repository](https://github.com/esvit/ng-table)|
-|**Stars**||2,821 :star:|
 |**Themes**|Bootstrap, Foundation, Semantic UI, jQuery UI, Custom|Custom|
-|**Website**|[Website](https://editor.datatables.net/)|[Website](http://ng-table.com/)|
-|**Demo**|[Demo](https://editor.datatables.net/examples/index)|[Demo](http://ng-table.com/)|
+|**Website**|[Website](https://editor.datatables.net/)|[Website](https://esvit.github.io/ng-table/api-docs/index.html)|
+|**Demo**|[Demo](https://editor.datatables.net/examples/index)|[Demo](https://github.com/esvit/ng-table/blob/master/demo-site/index.html)|
+|**Tech Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**General**|||
-|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Print Mode**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/extensions/exportButtons.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLSX](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xlsx.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Rows**|||
-|**Rows Grouping**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/grouping/demo-grouping-basic)|
+|**Rows Grouping**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://github.com/esvit/ng-table/blob/master/demo-site/views/grouping/demo-grouping-basic.html)|
 |**Full Width Rows**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Rows Selection**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://datatables.net/examples/api/select_row.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Dynamic Row Height**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Set, Custom|Text, Number, Set, Custom|
-|**Reordering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/columns/demo-reordering)|
+|**Pinning**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/inline-editing/fixedcolumns.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Selection**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/advanced/multiItem.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Cells**|||
 |**Validation**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/api/clientValidation.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|

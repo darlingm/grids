@@ -2,15 +2,13 @@
 |-----|-------|-------|
 |**Logo**|![Logo](http://www.jqwidgets.com/wp-content/design/i/logo-jqwidgets.svg)||
 |**Last Editor**|[vvidolov](https://github.com/vvidolov) (JQWidgets Sales)|[AmitMY](https://github.com/AmitMY) (User)|
-|**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
+|**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
 |**Description**|Advanced Data Grid |Simple table with sorting and filtering|
 |**License**|[License](https://www.jqwidgets.com/license/)|BSD-3-Clause|
 |**Price**|[Price]( https://www.jqwidgets.com/license/)|Free|
-|**Repository**|[Repository](https://github.com/jqwidgets/jQWidgets)|[Repository](https://github.com/esvit/ng-table)|
-|**Stars**|266 :star:|2,821 :star:|
 |**Themes**|More than 20, including theme builder|Custom|
-|**Website**|[Website](https://www.jqwidgets.com/)|[Website](http://ng-table.com/)|
-|**Demo**|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|[Demo](http://ng-table.com/)|
+|**Website**|[Website](https://www.jqwidgets.com/)|[Website](https://esvit.github.io/ng-table/api-docs/index.html)|
+|**Demo**|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|[Demo](https://github.com/esvit/ng-table/blob/master/demo-site/index.html)|
 |**Tech Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**General**|||
@@ -37,7 +35,7 @@
 |**Aggregation**|Sum, Average, Min, Max, First, Last, Custom|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Cells**|||
-|**Custom Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/formatting/demo-cell-values)|
+|**Custom Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://github.com/esvit/ng-table/blob/master/demo-site/views/formatting/demo-cell-values.html)|
 |**Validation**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Clipboard**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Keyboard Navigation**|Arrows, Enter, Tab, Page, Home|![red](http://placehold.it/23/f03c15/000000?text=+)|

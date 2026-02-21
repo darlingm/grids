@@ -2,10 +2,8 @@
 |-----|-------|-------|
 |**Description**|Simple table with sorting and filtering|A Data Grid|
 |**License**|BSD-3-Clause|MIT|
-|**Repository**|[Repository](https://github.com/esvit/ng-table)|[Repository](https://github.com/angular-ui/ui-grid)|
-|**Stars**|2,821 :star:|5,406 :star:|
-|**Website**|[Website](http://ng-table.com/)|[Website](http://ui-grid.info/)|
-|**Demo**|[Demo](http://ng-table.com/)|[Demo](http://ui-grid.info/)|
+|**Website**|[Website](https://esvit.github.io/ng-table/api-docs/index.html)|[Website](http://ui-grid.info/)|
+|**Demo**|[Demo](https://github.com/esvit/ng-table/blob/master/demo-site/index.html)|[Demo](http://ui-grid.info/)|
 |**-**|||
 |**General**|||
 |**Export**|![red](http://placehold.it/23/f03c15/000000?text=+)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png)|
@@ -20,10 +18,10 @@
 |**Columns**|||
 |**Pinning**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/203_pinning)|
 |**Resizing**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/204_column_resizing)|
+|**Column Menu**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Aggregation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Sum, Average, Min, Max, Custom|
 |**-**|||
 |**Cells**|||
-|**Custom Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/formatting/demo-cell-values)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Validation**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/322_validation)|
 |**Custom styling**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Keyboard Navigation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Arrows, Enter, Tab, Page|

@@ -5,14 +5,14 @@
 |**Description**||A Data Grid|
 |**License**|[License](https://editor.datatables.net/license/)|MIT|
 |**Price**|$119+|Free|
-|**Repository**||[Repository](https://github.com/angular-ui/ui-grid)|
-|**Stars**||5,406 :star:|
 |**Themes**|Bootstrap, Foundation, Semantic UI, jQuery UI, Custom|Custom|
 |**Website**|[Website](https://editor.datatables.net/)|[Website](http://ui-grid.info/)|
 |**Demo**|[Demo](https://editor.datatables.net/examples/index)|[Demo](http://ui-grid.info/)|
+|**Tech Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**General**|||
-|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png)|
+|**Print Mode**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/extensions/exportButtons.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLSX](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xlsx.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png)|
 |**Virtual Pagination**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/212_infinite_scroll)|
 |**-**|||
 |**Rows**|||
@@ -21,13 +21,12 @@
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Set, Custom|Text, Number, Set, Custom|
-|**Pinning**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/203_pinning)|
-|**Reordering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Resizing**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ui-grid.info/docs/#/tutorial/204_column_resizing)|
+|**Selection**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://editor.datatables.net/examples/advanced/multiItem.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Column Menu**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
 |**Aggregation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Sum, Average, Min, Max, Custom|
 |**-**|||
 |**Cells**|||
-|**Custom Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://datatables.net/examples/advanced_init/column_render.html)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**Keyboard Navigation**|Arrows, Enter, Tab, Page, Home, End|Arrows, Enter, Tab, Page|
 |**-**|||
 |**Nice To Have**|||

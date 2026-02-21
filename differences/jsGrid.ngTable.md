@@ -5,28 +5,24 @@
 |**Frameworks**|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png)|![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png)|
 |**Description**|Lightweight Data Grid Plugin|Simple table with sorting and filtering|
 |**License**|MIT|BSD-3-Clause|
-|**Repository**|[Repository](https://github.com/tabalinas/jsgrid)|[Repository](https://github.com/esvit/ng-table)|
-|**Stars**|1,475 :star:|2,821 :star:|
 |**Themes**|Default, Custom|Custom|
-|**Website**|[Website](http://js-grid.com/)|[Website](http://ng-table.com/)|
-|**Demo**|[Demo](http://js-grid.com/demos)|[Demo](http://ng-table.com/)|
+|**Website**|[Website](http://js-grid.com/)|[Website](https://esvit.github.io/ng-table/api-docs/index.html)|
+|**Demo**|[Demo](http://js-grid.com/demos)|[Demo](https://github.com/esvit/ng-table/blob/master/demo-site/index.html)|
 |**-**|||
 |**General**|||
 |**Virtual Pagination**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Rows**|||
-|**Rows Grouping**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/grouping/demo-grouping-basic)|
+|**Rows Grouping**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://github.com/esvit/ng-table/blob/master/demo-site/views/grouping/demo-grouping-basic.html)|
 |**Rows Selection**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Columns**|||
-|**Filters**|![red](http://placehold.it/23/f03c15/000000?text=+)|Text, Number, Set, Custom|
-|**Reordering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/columns/demo-reordering)|
+|**Filters**|Text, Number, Custom|Text, Number, Set, Custom|
+|**Reordering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://github.com/esvit/ng-table/blob/master/demo-site/views/columns/demo-reordering.html)|
 |**Header Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Cells**|||
-|**Custom Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/formatting/demo-cell-values)|
 |**Formula Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Inline Editing**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://ng-table.com/#/editing/demo-inline)|
 |**Validation**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
 |**-**|||
 |**Nice To Have**|||
