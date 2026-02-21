@@ -1,0 +1,102 @@
+{
+    "lastEditor": {
+        "user": "Codex",
+        "rank": "contributor"
+    },
+    "info": {
+        "name": "MUI X Data Grid",
+        "logo": "https://mui.com/static/logo.png",
+        "description": "React data grid component suite from MUI X",
+        "license": "MIT (Community) / Commercial (Pro, Premium)",
+        "repository": "mui/mui-x",
+        "website": {
+            "link": "https://mui.com/x/react-data-grid/",
+            "demo": "https://mui.com/x/react-data-grid/"
+        },
+        "price": "Free (MIT, C) / Paid (Pro/Premium, C) ([Pricing](https://mui.com/pricing/))",
+        "frameworks": [
+            "React"
+        ],
+        "layoutThemes": [
+            "Material",
+            "Custom"
+        ],
+        "techSupport": true
+    },
+    "features": {
+        "animations": false,
+        "customIcons": "https://mui.com/x/react-data-grid/components/",
+        "customOverlays": "https://mui.com/x/react-data-grid/overlays/",
+        "export": [
+            "CSV",
+            "XLSX"
+        ],
+        "globalSearch": "https://mui.com/x/react-data-grid/filtering/quick-filter/",
+        "internationalisation": "https://mui.com/x/react-data-grid/localization/",
+        "masterSlave": "https://mui.com/x/react-data-grid/master-detail/",
+        "pagination": "https://mui.com/x/react-data-grid/pagination/",
+        "pivoting": "https://mui.com/x/react-data-grid/pivoting/",
+        "print": "https://mui.com/x/react-data-grid/export/",
+        "RTLSupport": "https://mui.com/material-ui/customization/right-to-left/",
+        "statusBar": false,
+        "touchSupport": false,
+        "virtualPagination": "https://mui.com/x/react-data-grid/server-side-data/lazy-loading/",
+        "visualisation": null,
+        "columns": {
+            "aggregation": [
+                "Sum",
+                "Average",
+                "Min",
+                "Max"
+            ],
+            "collapsible": false,
+            "menu": "https://mui.com/x/react-data-grid/column-menu/",
+            "filterTypes": [
+                "Text",
+                "Number",
+                "Date",
+                "Set",
+                "Custom"
+            ],
+            "filtering": "https://mui.com/x/react-data-grid/filtering/",
+            "grouping": "https://mui.com/x/react-data-grid/column-groups/",
+            "headerRendering": "https://mui.com/x/react-data-grid/column-header/",
+            "pinning": "https://mui.com/x/react-data-grid/column-pinning/",
+            "reorder": "https://mui.com/x/react-data-grid/column-ordering/",
+            "resizing": "https://mui.com/x/react-data-grid/column-dimensions/",
+            "selection": false,
+            "sorting": "https://mui.com/x/react-data-grid/sorting/"
+        },
+        "rows": {
+            "contextMenu": "https://mui.com/x/react-data-grid/components/",
+            "dynamicHeight": "https://mui.com/x/react-data-grid/row-height/",
+            "dynamicInsert": "https://mui.com/x/react-data-grid/row-updates/",
+            "dynamicRemove": "https://mui.com/x/react-data-grid/row-updates/",
+            "floating": "https://mui.com/x/react-data-grid/row-pinning/",
+            "fullWidth": false,
+            "grouping": "https://mui.com/x/react-data-grid/row-grouping/",
+            "numbering": false,
+            "reorder": "https://mui.com/x/react-data-grid/row-ordering/",
+            "selection": "https://mui.com/x/react-data-grid/row-selection/",
+            "virtualization": "https://mui.com/x/react-data-grid/virtualization/"
+        },
+        "cells": {
+            "clipboard": "https://mui.com/x/react-data-grid/clipboard/",
+            "customRendering": "https://mui.com/x/react-data-grid/cells/",
+            "editing": "https://mui.com/x/react-data-grid/editing/",
+            "formula": false,
+            "keyboardNavigation": [
+                "Arrows",
+                "Enter",
+                "Tab",
+                "Page",
+                "Home",
+                "End"
+            ],
+            "merge": "https://mui.com/x/react-data-grid/row-spanning/",
+            "validation": "https://mui.com/x/react-data-grid/editing/#validation",
+            "rangeSelection": "https://mui.com/x/react-data-grid/cell-selection/",
+            "styling": "https://mui.com/x/react-data-grid/style/"
+        }
+    }
+}

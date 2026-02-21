@@ -1,0 +1,86 @@
+{
+    "lastEditor": {
+        "user": "Codex",
+        "rank": "contributor"
+    },
+    "info": {
+        "name": "React Data Grid",
+        "logo": null,
+        "description": "Feature-rich React data grid for large datasets",
+        "license": "MIT",
+        "repository": "Comcast/react-data-grid",
+        "website": {
+            "link": "https://comcast.github.io/react-data-grid/",
+            "demo": "https://comcast.github.io/react-data-grid/#/CommonFeatures"
+        },
+        "price": "Free (C) ([MIT](https://github.com/Comcast/react-data-grid/blob/main/LICENSE))",
+        "frameworks": [
+            "React"
+        ],
+        "layoutThemes": [
+            "Light",
+            "Dark",
+            "Custom"
+        ],
+        "techSupport": false
+    },
+    "features": {
+        "animations": false,
+        "customIcons": false,
+        "customOverlays": "https://comcast.github.io/react-data-grid/#/NoRows",
+        "export": null,
+        "globalSearch": false,
+        "internationalisation": false,
+        "masterSlave": false,
+        "pagination": false,
+        "pivoting": false,
+        "print": false,
+        "RTLSupport": "https://github.com/Comcast/react-data-grid#features",
+        "statusBar": false,
+        "touchSupport": false,
+        "virtualPagination": "https://github.com/Comcast/react-data-grid#features",
+        "visualisation": null,
+        "columns": {
+            "aggregation": null,
+            "collapsible": false,
+            "menu": false,
+            "filterTypes": null,
+            "filtering": false,
+            "grouping": "https://comcast.github.io/react-data-grid/#/ColumnGrouping",
+            "headerRendering": "https://comcast.github.io/react-data-grid/#/CustomizableRenderers",
+            "pinning": "https://github.com/Comcast/react-data-grid#features",
+            "reorder": false,
+            "resizing": "https://github.com/Comcast/react-data-grid#features",
+            "selection": false,
+            "sorting": "https://github.com/Comcast/react-data-grid#features"
+        },
+        "rows": {
+            "contextMenu": false,
+            "dynamicHeight": "https://comcast.github.io/react-data-grid/#/VariableRowHeight",
+            "dynamicInsert": false,
+            "dynamicRemove": false,
+            "floating": false,
+            "fullWidth": false,
+            "grouping": "https://comcast.github.io/react-data-grid/#/RowGrouping",
+            "numbering": false,
+            "reorder": false,
+            "selection": "https://github.com/Comcast/react-data-grid#features",
+            "virtualization": "https://github.com/Comcast/react-data-grid#features"
+        },
+        "cells": {
+            "clipboard": "https://github.com/Comcast/react-data-grid#features",
+            "customRendering": "https://comcast.github.io/react-data-grid/#/CustomizableRenderers",
+            "editing": "https://comcast.github.io/react-data-grid/#/CommonFeatures",
+            "formula": false,
+            "keyboardNavigation": [
+                "Arrows",
+                "Enter",
+                "Tab"
+            ],
+            "merge": false,
+            "validation": false,
+            "rangeSelection": "https://github.com/Comcast/react-data-grid#features",
+            "styling": "https://github.com/Comcast/react-data-grid#styling-and-customization"
+        }
+    }
+}
