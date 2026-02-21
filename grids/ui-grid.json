@@ -50,7 +50,7 @@
                 "Custom"
             ],
             "collapsible": false,
-            "menu": false,
+            "menu": true,
             "filterTypes": [
                 "Text",
                 "Number",
@@ -81,7 +81,7 @@
         },
         "cells": {
             "clipboard": false,
-            "customRendering": false,
+            "customRendering": true,
             "editing": "http://ui-grid.info/docs/#/tutorial/201_editable",
             "formula": false,
             "keyboardNavigation": [
