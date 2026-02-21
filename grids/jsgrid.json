@@ -43,7 +43,11 @@
             "aggregation": null,
             "collapsible": false,
             "menu": false,
-            "filterTypes": null,
+            "filterTypes": [
+                "Text",
+                "Number",
+                "Custom"
+            ],
             "filtering": true,
             "grouping": false,
             "headerRendering": true,
@@ -68,8 +72,8 @@
         },
         "cells": {
             "clipboard": false,
-            "customRendering": false,
-            "editing": false,
+            "customRendering": true,
+            "editing": true,
             "formula": true,
             "keyboardNavigation": null,
             "merge": false,
