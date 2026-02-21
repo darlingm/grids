@@ -13,7 +13,7 @@
             "link": "https://esvit.github.io/ng-table/api-docs/index.html",
             "demo": "https://github.com/esvit/ng-table/blob/master/demo-site/index.html"
         },
-        "price": "Free",
+        "price": "Free (C) ([BSD-3-Clause](https://github.com/esvit/ng-table/blob/master/LICENSE))",
         "frameworks": [
             "Angular1"
         ],

@@ -3,37 +3,37 @@
 |**Logo**|![Logo](https://www.ag-grid.com/images/ag-grid-social.png)|![Logo](https://fancygrid.com/img/logo.png)|
 |**Last Editor**|[AmitMY](https://github.com/AmitMY) (User)|[NickThomson1977](https://github.com/NickThomson1977) (FancyGrid CEO)|
 |**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png)|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|
-|**Description**||JavaScript Grid Library|
+|**Description**|Enterprise edition of AG Grid with advanced data-grid features and support|JavaScript Grid Library|
 |**License**|[License](https://www.ag-grid.com/license-pricing/)|[License](https://fancygrid.com/pricing/)|
-|**Price**|From $999 USD per developer|Free/$549+|
+|**Price**|Paid ($999+ / dev; C) ([Pricing](https://www.ag-grid.com/license-pricing/))|Paid ($549+ / dev; 60-day trial) ([Pricing](https://fancygrid.com/pricing/))|
 |**Themes**|Quartz, Alpine, Balham, Material, Custom|Blue, Dark, Bootstrap, Gray, Sand, Default|
 |**Website**|[Website](https://www.ag-grid.com/)|[Website](https://fancygrid.com/)|
 |**Demo**|[Demo](https://www.ag-grid.com/example/)|[Demo](https://fancygrid.com/gallery/)|
 |**-**|||
 |**General**|||
-|**Pivot Mode**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-pivoting/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Print Mode**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-for-print/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Pivot Mode**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-pivoting/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Print Mode**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-for-print/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLSX](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xlsx.png)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png)|
-|**Virtual Pagination**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-data-grid/infinite-scrolling/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Virtual Pagination**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-data-grid/infinite-scrolling/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**Rows**|||
-|**Floating Rows**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-data-grid/row-pinning/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Full Width Rows**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-data-grid/full-width-rows/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Rows Numbering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://fancygrid.com/samples/columns/order-column)|
-|**Virtualization**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Dynamic Row Height**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-row-height/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Floating Rows**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-data-grid/row-pinning/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Full Width Rows**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-data-grid/full-width-rows/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Rows Numbering**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](http://fancygrid.com/samples/columns/order-column)|
+|**Virtualization**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Dynamic Row Height**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-row-height/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Number, Date, Set, Custom|Text, Number, Date, Set|
-|**Selection**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/selection)|
-|**Aggregation**|Sum, Average, Min, Max, First, Last|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Header Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-header-rendering/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Selection**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/selection)|
+|**Aggregation**|Sum, Average, Min, Max, First, Last|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Header Rendering**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-header-rendering/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**Cells**|||
-|**Validation**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
+|**Validation**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
 |**Keyboard Navigation**|Arrows, Enter, Tab|Arrows, Enter|
 |**-**|||
 |**Nice To Have**|||
-|**Custom Overlays**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-overlays/#gsc.tab=0)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Master/Slave**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-data-grid/aligned-grids/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**RTL Support**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.ag-grid.com/javascript-grid-rtl/)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Custom Overlays**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-overlays/#gsc.tab=0)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Master/Slave**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-data-grid/aligned-grids/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**RTL Support**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.ag-grid.com/javascript-grid-rtl/)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|

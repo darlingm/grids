@@ -13,7 +13,7 @@
             "link": "http://ui-grid.info/",
             "demo": "http://ui-grid.info/"
         },
-        "price": "Free",
+        "price": "Free (C) ([MIT](https://github.com/angular-ui/ui-grid/blob/master/LICENSE.md))",
         "frameworks": [
             "Angular1"
         ],

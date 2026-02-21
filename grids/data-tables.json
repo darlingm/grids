@@ -13,7 +13,7 @@
             "link": "https://datatables.net/",
             "demo": "https://datatables.net/examples/index"
         },
-        "price": "Free",
+        "price": "Free (C) ([MIT](https://datatables.net/license/))",
         "frameworks": [
             "jQuery"
         ],

@@ -5,41 +5,41 @@
 |**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png)|
 |**Description**|JavaScript Grid Library|Lightweight Data Grid Plugin|
 |**License**|[License](https://fancygrid.com/pricing/)|MIT|
-|**Price**|Free/$549+|Free|
+|**Price**|Paid ($549+ / dev; 60-day trial) ([Pricing](https://fancygrid.com/pricing/))|Free (C) ([MIT](https://github.com/tabalinas/jsgrid/blob/master/LICENSE))|
 |**Themes**|Blue, Dark, Bootstrap, Gray, Sand, Default|Default, Custom|
 |**Website**|[Website](https://fancygrid.com/)|[Website](http://js-grid.com/)|
 |**Demo**|[Demo](https://fancygrid.com/gallery/)|[Demo](http://js-grid.com/demos)|
-|**Tech Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Tech Support**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**General**|||
-|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Virtual Pagination**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
+|**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Virtual Pagination**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
 |**-**|||
 |**Rows**|||
-|**Rows Grouping**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/grouping)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Context Menu**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Full Width Rows**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
-|**Rows Numbering**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](http://fancygrid.com/samples/columns/order-column)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Dynamic Row Height**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
+|**Rows Grouping**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/grouping)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Context Menu**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Full Width Rows**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
+|**Rows Numbering**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](http://fancygrid.com/samples/columns/order-column)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Dynamic Row Height**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Number, Date, Set|Text, Number, Custom|
-|**Pinning**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Reordering**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Resizing**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/columns)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Header Grouping**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/grouped-header)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Selection**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/selection)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Column Menu**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/misc/menu)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Header Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
+|**Pinning**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Reordering**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Resizing**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/columns)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Header Grouping**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/grouped-header)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Selection**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/selection)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Column Menu**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/misc/menu)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Header Rendering**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
 |**-**|||
 |**Cells**|||
-|**Clipboard**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Keyboard Navigation**|Arrows, Enter|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Range Selection**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Clipboard**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Keyboard Navigation**|Arrows, Enter|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Range Selection**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**Nice To Have**|||
-|**Animations**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Custom Overlays**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
-|**Global Search**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/filtering)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**RTL Support**|![red](http://placehold.it/23/f03c15/000000?text=+)|![blue](http://placehold.it/23/1589F0/000000?text=+)|
-|**Footer**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/bars)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Animations**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Custom Overlays**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
+|**Global Search**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/filtering)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**RTL Support**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![blue](https://img.shields.io/badge/%20-1589F0?style=flat-square)|
+|**Footer**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/bars)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|

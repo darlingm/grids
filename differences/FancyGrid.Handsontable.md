@@ -5,31 +5,31 @@
 |**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png)|
 |**Description**|JavaScript Grid Library|JS grid with Excel's look & feel|
 |**License**|[License](https://fancygrid.com/pricing/)|[License](https://github.com/handsontable/handsontable/blob/master/LICENSE.txt)|
-|**Price**|Free/$549+|Free/$899+|
+|**Price**|Paid ($549+ / dev; 60-day trial) ([Pricing](https://fancygrid.com/pricing/))|Free (NC hobby) / Paid ($899+; C) ([Pricing](https://handsontable.com/pricing))|
 |**Themes**|Blue, Dark, Bootstrap, Gray, Sand, Default|Excel, Custom|
 |**Website**|[Website](https://fancygrid.com/)|[Website](https://handsontable.com)|
 |**Demo**|[Demo](https://fancygrid.com/gallery/)|[Demo](https://handsontable.com/demo)|
 |**-**|||
 |**General**|||
 |**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png)|
-|**Pagination**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/paging)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Pagination**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/paging)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**-**|||
 |**Rows**|||
-|**Floating Rows**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/api/options/#fixedrowsbottom)|
-|**Virtualization**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/javascript-data-grid/row-virtualization/)|
-|**Dynamic Row Height**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/row-height)|
+|**Floating Rows**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/api/options/#fixedrowsbottom)|
+|**Virtualization**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/javascript-data-grid/row-virtualization/)|
+|**Dynamic Row Height**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/row-height)|
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Number, Date, Set|Text, Number, Set|
-|**Aggregation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Average|
-|**Header Rendering**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/column-header)|
+|**Aggregation**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|Average|
+|**Header Rendering**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/column-header)|
 |**-**|||
 |**Cells**|||
 |**Keyboard Navigation**|Arrows, Enter|Arrows, Enter, Tab, Page, Home, End, UNDO/REDO|
-|**Merge Cells**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/javascript-data-grid/merge-cells/)|
+|**Merge Cells**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/javascript-data-grid/merge-cells/)|
 |**-**|||
 |**Nice To Have**|||
-|**Animations**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Custom Overlays**|![red](http://placehold.it/23/f03c15/000000?text=+)|![blue](http://placehold.it/23/1589F0/000000?text=+)|
-|**RTL Support**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://handsontable.com/docs/javascript-data-grid/layout-direction/)|
-|**Footer**|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://fancygrid.com/docs/grid-concepts/bars)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Animations**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Custom Overlays**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![blue](https://img.shields.io/badge/%20-1589F0?style=flat-square)|
+|**RTL Support**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://handsontable.com/docs/javascript-data-grid/layout-direction/)|
+|**Footer**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://fancygrid.com/docs/grid-concepts/bars)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|

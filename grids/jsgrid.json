@@ -13,7 +13,7 @@
             "link": "http://js-grid.com/",
             "demo": "http://js-grid.com/demos"
         },
-        "price": "Free",
+        "price": "Free (C) ([MIT](https://github.com/tabalinas/jsgrid/blob/master/LICENSE))",
         "frameworks": [
             "jQuery"
         ],

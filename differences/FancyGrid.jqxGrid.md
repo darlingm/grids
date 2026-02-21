@@ -5,32 +5,32 @@
 |**Frameworks**|![Javascript](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/javascript.png) ![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|![jQuery](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/jquery.png) ![Angular1](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular1.png) ![Angular2](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/angular2.png) ![React](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/react.png) ![Vue](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/vue.png) ![Web Components](https://raw.githubusercontent.com/AmitMY/grids/master/assets/frameworks/web%20components.png)|
 |**Description**|JavaScript Grid Library|Advanced Data Grid |
 |**License**|[License](https://fancygrid.com/pricing/)|[License](https://www.jqwidgets.com/license/)|
-|**Price**|Free/$549+|[Price]( https://www.jqwidgets.com/license/)|
+|**Price**|Paid ($549+ / dev; 60-day trial) ([Pricing](https://fancygrid.com/pricing/))|Paid ($399+ / dev; C) ([License & Pricing](https://www.jqwidgets.com/license/))|
 |**Themes**|Blue, Dark, Bootstrap, Gray, Sand, Default|More than 20, including theme builder|
 |**Website**|[Website](https://fancygrid.com/)|[Website](https://www.jqwidgets.com/)|
 |**Demo**|[Demo](https://fancygrid.com/gallery/)|[Demo](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/index.htm)|
 |**-**|||
 |**General**|||
-|**Print Mode**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/printing.htm)|
+|**Print Mode**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/printing.htm)|
 |**Export**|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png)|![CSV](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/csv.png), ![XLS](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/xls.png), ![PDF](https://raw.githubusercontent.com/teambox/Free-file-icons/master/32px/pdf.png), TSV, JSON|
-|**Virtual Pagination**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/deferredscrollinglargedata.htm)|
+|**Virtual Pagination**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/deferredscrollinglargedata.htm)|
 |**-**|||
 |**Rows**|||
-|**Virtualization**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
-|**Dynamic Add Rows**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Dynamic Remove Rows**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Dynamic Row Height**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/autorowheight.htm)|
+|**Virtualization**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
+|**Dynamic Add Rows**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Dynamic Remove Rows**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Dynamic Row Height**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/autorowheight.htm)|
 |**-**|||
 |**Columns**|||
 |**Filters**|Text, Number, Date, Set|Text, Number, Date, Custom|
-|**Aggregation**|![red](http://placehold.it/23/f03c15/000000?text=+)|Sum, Average, Min, Max, First, Last, Custom|
+|**Aggregation**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|Sum, Average, Min, Max, First, Last, Custom|
 |**-**|||
 |**Cells**|||
-|**Custom Rendering**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
-|**Formula Support**|![green](http://placehold.it/23/c5f015/000000?text=+)|![red](http://placehold.it/23/f03c15/000000?text=+)|
+|**Custom Rendering**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
+|**Formula Support**|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|
 |**Keyboard Navigation**|Arrows, Enter|Arrows, Enter, Tab, Page, Home|
 |**-**|||
 |**Nice To Have**|||
-|**Custom Overlays**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+)|
-|**Master/Slave**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/masterdetails.htm)|
-|**RTL Support**|![red](http://placehold.it/23/f03c15/000000?text=+)|![green](http://placehold.it/23/c5f015/000000?text=+) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/rtl.htm)|
+|**Custom Overlays**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square)|
+|**Master/Slave**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/masterdetails.htm)|
+|**RTL Support**|![red](https://img.shields.io/badge/%20-f03c15?style=flat-square)|![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) [:book:](https://www.jqwidgets.com/jquery-widgets-demo/demos/jqxgrid/rtl.htm)|

@@ -13,7 +13,7 @@
             "link": "https://www.ag-grid.com/",
             "demo": "https://www.ag-grid.com/example/"
         },
-        "price": "Free",
+        "price": "Free (C) ([MIT](https://github.com/ag-grid/ag-grid/blob/latest/LICENSE.txt))",
         "frameworks": [
             "Javascript",
             "Angular2",

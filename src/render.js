@@ -83,7 +83,7 @@ class Render {
                 c = "1589F0";
         }
 
-        return "![" + color + "](http://placehold.it/23/" + c + "/000000?text=+)"
+        return "![" + color + "](https://img.shields.io/badge/%20-" + c + "?style=flat-square)"
     }
 
     static boolLinkNull(any) {

@@ -30,7 +30,7 @@ This comparison is alphabetical, to avoid owner's bias.
 *Note:* This MD table has horizontal scrolling. Please use the middle mouse button to see all the grids.
 
 **Legend**:
-- ![green](http://placehold.it/20/c5f015/000000?text=+) Has.
-- ![red](http://placehold.it/20/f03c15/000000?text=+) Does not have.
-- ![blue](http://placehold.it/20/1589F0/000000?text=+) N/A.
+- ![green](https://img.shields.io/badge/%20-c5f015?style=flat-square) Has.
+- ![red](https://img.shields.io/badge/%20-f03c15?style=flat-square) Does not have.
+- ![blue](https://img.shields.io/badge/%20-1589F0?style=flat-square) N/A.
 - :book: Documentation link.

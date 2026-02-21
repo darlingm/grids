@@ -6,14 +6,14 @@
     "info": {
         "name": "ag-Grid Enterprise",
         "logo": "https://www.ag-grid.com/images/ag-grid-social.png",
-        "description": "",
+        "description": "Enterprise edition of AG Grid with advanced data-grid features and support",
         "license": "https://www.ag-grid.com/license-pricing/",
         "repository": "ag-grid/ag-grid",
         "website": {
             "link": "https://www.ag-grid.com/",
             "demo": "https://www.ag-grid.com/example/"
         },
-        "price": "From $999 USD per developer",
+        "price": "Paid ($999+ / dev; C) ([Pricing](https://www.ag-grid.com/license-pricing/))",
         "frameworks": [
             "Javascript",
             "Angular2",
