@@ -8,27 +8,23 @@
         "logo": "https://www.ag-grid.com/images/ag-grid-social.png",
         "description": "Advanced Data Grid / Data Table",
         "license": "MIT",
-        "repository": "ceolter/ag-grid",
+        "repository": "ag-grid/ag-grid",
         "website": {
             "link": "https://www.ag-grid.com/",
-            "demo": "https://www.ag-grid.com/example.php"
+            "demo": "https://www.ag-grid.com/example/"
         },
         "price": "Free",
         "frameworks": [
             "Javascript",
-            "Angular1",
             "Angular2",
             "React",
-            "Aurelia",
-            "Web Components",
             "Vue"
         ],
         "layoutThemes": [
-            "Fresh",
-            "Blue",
-            "Dark",
+            "Quartz",
+            "Alpine",
+            "Balham",
             "Material",
-            "Bootstrap",
             "Custom"
         ],
         "techSupport": false
@@ -38,18 +34,17 @@
         "customIcons": "https://www.ag-grid.com/javascript-grid-icons/#gsc.tab=0",
         "customOverlays": "https://www.ag-grid.com/javascript-grid-overlays/#gsc.tab=0",
         "export": [
-            "CSV",
-            "XLS"
+            "CSV"
         ],
         "globalSearch": "https://www.ag-grid.com/javascript-grid-filtering/#gsc.tab=0",
         "internationalisation": "https://www.ag-grid.com/javascript-grid-internationalisation/#gsc.tab=0",
-        "masterSlave": "https://www.ag-grid.com/javascript-grid-master-slave/#gsc.tab=0",
+        "masterSlave": "https://www.ag-grid.com/javascript-data-grid/aligned-grids/",
         "pagination": "https://www.ag-grid.com/javascript-grid-pagination/#gsc.tab=0",
         "pivoting": false,
         "print": "https://www.ag-grid.com/javascript-grid-for-print/",
         "RTLSupport": "https://www.ag-grid.com/javascript-grid-rtl/",
         "statusBar": false,
-        "touchSupport": "https://www.ag-grid.com/javascript-grid-touch/#gsc.tab=0",
+        "touchSupport": "https://www.ag-grid.com/javascript-data-grid/touch/",
         "virtualPagination": "https://www.ag-grid.com/javascript-data-grid/infinite-scrolling/",
         "visualisation": null,
         "columns": {
@@ -72,12 +67,12 @@
             "sorting": "https://www.ag-grid.com/javascript-grid-sorting/"
         },
         "rows": {
-            "contextMenu": "https://www.ag-grid.com/javascript-grid-context-menu/#gsc.tab=0",
+            "contextMenu": false,
             "dynamicHeight": "https://www.ag-grid.com/javascript-grid-row-height/",
             "dynamicInsert": "https://www.ag-grid.com/javascript-grid-insert-remove/#gsc.tab=0",
             "dynamicRemove": "https://www.ag-grid.com/javascript-grid-insert-remove/#gsc.tab=0",
-            "floating": "https://www.ag-grid.com/javascript-grid-floating/#gsc.tab=0",
-            "fullWidth": "https://www.ag-grid.com/javascript-grid-master-detail/",
+            "floating": "https://www.ag-grid.com/javascript-data-grid/row-pinning/",
+            "fullWidth": "https://www.ag-grid.com/javascript-data-grid/full-width-rows/",
             "grouping": false,
             "numbering": false,
             "reorder": false,
@@ -88,7 +83,7 @@
             "clipboard": false,
             "customRendering": "https://www.ag-grid.com/javascript-grid-cell-rendering/#gsc.tab=0",
             "editing": "https://www.ag-grid.com/javascript-grid-cell-editing/#gsc.tab=0",
-            "formula": "https://www.ag-grid.com/javascript-grid-cell-expressions/#gsc.tab=0",
+            "formula": false,
             "keyboardNavigation": [
                 "Arrows",
                 "Enter",
