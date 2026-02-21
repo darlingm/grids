@@ -5,9 +5,9 @@
     },
     "info": {
         "name": "ag-Grid Enterprise",
-        "logo": "https://www.ag-grid.com/images/logo.png",
+        "logo": "https://www.ag-grid.com/images/ag-grid-social.png",
         "description": "",
-        "license": "https://github.com/ceolter/ag-grid-enterprise/blob/master/LICENSE.md",
+        "license": "https://www.ag-grid.com/license-pricing/",
         "repository": "ceolter/ag-grid-enterprise",
         "website": {
             "link": "https://www.ag-grid.com/",
@@ -50,7 +50,7 @@
         "RTLSupport": "https://www.ag-grid.com/javascript-grid-rtl/",
         "statusBar": "https://www.ag-grid.com/javascript-grid-status-bar/#gsc.tab=0",
         "touchSupport": "https://www.ag-grid.com/javascript-grid-touch/#gsc.tab=0",
-        "virtualPagination": "https://www.ag-grid.com/javascript-grid-virtual-paging/#gsc.tab=0",
+        "virtualPagination": "https://www.ag-grid.com/javascript-data-grid/infinite-scrolling/",
         "visualisation": null,
         "columns": {
             "aggregation": [
@@ -105,7 +105,7 @@
             "merge": false,
             "validation": false,
             "rangeSelection": "https://www.ag-grid.com/javascript-grid-range-selection/",
-            "styling": "https://www.ag-grid.com/javascript-grid-cell-styling/#gsc.tab=0"
+            "styling": "https://www.ag-grid.com/javascript-data-grid/cell-styles/"
         }
     }
 }
