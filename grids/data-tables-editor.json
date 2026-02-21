@@ -24,21 +24,23 @@
             "jQuery UI",
             "Custom"
         ],
-        "techSupport": false
+        "techSupport": true
     },
     "features": {
         "animations": false,
         "customIcons": false,
         "customOverlays": null,
         "export": [
-            "CSV"
+            "CSV",
+            "XLSX",
+            "PDF"
         ],
         "globalSearch": "https://datatables.net/examples/api/multi_filter.html",
         "internationalisation": "https://datatables.net/manual/i18n",
         "masterSlave": false,
         "pagination": "https://datatables.net/examples/basic_init/alt_pagination.html",
         "pivoting": false,
-        "print": false,
+        "print": "https://editor.datatables.net/examples/extensions/exportButtons.html",
         "RTLSupport": true,
         "statusBar": false,
         "touchSupport": true,
@@ -56,17 +58,17 @@
             "filtering": "https://datatables.net/examples/api/multi_filter.html",
             "grouping": false,
             "headerRendering": false,
-            "pinning": false,
-            "reorder": false,
+            "pinning": "https://editor.datatables.net/examples/inline-editing/fixedcolumns.html",
+            "reorder": "https://editor.datatables.net/examples/extensions/exportButtons.html",
             "resizing": false,
-            "selection": false,
+            "selection": "https://editor.datatables.net/examples/advanced/multiItem.html",
             "sorting": "https://datatables.net/examples/basic_init/table_sorting.html"
         },
         "rows": {
             "contextMenu": false,
             "dynamicHeight": false,
             "dynamicInsert": "https://datatables.net/examples/api/add_row.html",
-            "dynamicRemove": "https://datatables.net/examples/api/select_single_row.html",
+            "dynamicRemove": "https://editor.datatables.net/reference/button/remove",
             "floating": false,
             "fullWidth": false,
             "grouping": false,
