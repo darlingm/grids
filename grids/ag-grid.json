@@ -5,7 +5,7 @@
     },
     "info": {
         "name": "ag-Grid",
-        "logo": "https://www.ag-grid.com/images/logo.png",
+        "logo": "https://www.ag-grid.com/images/ag-grid-social.png",
         "description": "Advanced Data Grid / Data Table",
         "license": "MIT",
         "repository": "ceolter/ag-grid",
@@ -50,7 +50,7 @@
         "RTLSupport": "https://www.ag-grid.com/javascript-grid-rtl/",
         "statusBar": false,
         "touchSupport": "https://www.ag-grid.com/javascript-grid-touch/#gsc.tab=0",
-        "virtualPagination": "https://www.ag-grid.com/javascript-grid-virtual-paging/#gsc.tab=0",
+        "virtualPagination": "https://www.ag-grid.com/javascript-data-grid/infinite-scrolling/",
         "visualisation": null,
         "columns": {
             "aggregation": null,
@@ -97,7 +97,7 @@
             "merge": false,
             "validation": false,
             "rangeSelection": false,
-            "styling": "https://www.ag-grid.com/javascript-grid-cell-styling/#gsc.tab=0"
+            "styling": "https://www.ag-grid.com/javascript-data-grid/cell-styles/"
         }
     }
 }
