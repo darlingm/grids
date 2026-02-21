@@ -18,7 +18,9 @@
             "jQuery",
             "Angular1",
             "Angular2",
-            "React"
+            "React",
+            "Vue",
+            "Web Components"
         ],
         "layoutThemes": [
             "More than 20, including theme builder"
