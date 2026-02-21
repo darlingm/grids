@@ -5,13 +5,13 @@
     },
     "info": {
         "name": "FancyGrid",
-        "logo": "http://www.fancygrid.com/img/logo.png",
+        "logo": "https://fancygrid.com/img/logo.png",
         "description": "JavaScript Grid Library",
-        "license": "http://fancygrid.com/buy/",
+        "license": "https://fancygrid.com/pricing/",
         "repository": "FancyGrid/FancyGrid",
         "website": {
-            "link": "http://www.fancygrid.com/",
-            "demo": "http://www.fancygrid.com/gallery/"
+            "link": "https://fancygrid.com/",
+            "demo": "https://fancygrid.com/gallery/"
         },
         "price": "Free/$549+",
         "frameworks": [
@@ -19,6 +19,8 @@
             "jQuery",
             "Angular1",
             "Angular2",
+            "React",
+            "Vue",
             "Web Components"
         ],
         "layoutThemes": [
@@ -39,14 +41,14 @@
             "CSV",
             "XLS"
         ],
-        "globalSearch": "http://fancygrid.com/dashboards/staff/",
-        "internationalisation": "http://fancygrid.com/samples/local/i18n",
+        "globalSearch": "https://fancygrid.com/docs/grid-concepts/filtering",
+        "internationalisation": "https://fancygrid.com/docs/grid-concepts/localization",
         "masterSlave": false,
-        "pagination": "http://fancygrid.com/samples/paging/basic",
+        "pagination": "https://fancygrid.com/docs/grid-concepts/paging",
         "pivoting": false,
         "print": false,
         "RTLSupport": false,
-        "statusBar": "http://fancygrid.com/dashboards/iots/",
+        "statusBar": "https://fancygrid.com/docs/grid-concepts/bars",
         "touchSupport": true,
         "virtualPagination": false,
         "visualisation": [
@@ -57,21 +59,21 @@
         "columns": {
             "aggregation": null,
             "collapsible": true,
-            "menu": "http://fancygrid.com/samples/columns/column-menu",
+            "menu": "https://fancygrid.com/docs/misc/menu",
             "filterTypes": [
                 "Text",
                 "Number",
                 "Date",
                 "Set"
             ],
-            "filtering": "http://fancygrid.com/dashboards/employee/",
-            "grouping": "http://fancygrid.com/samples/columns/grouped-header",
+            "filtering": "https://fancygrid.com/docs/grid-concepts/filtering",
+            "grouping": "https://fancygrid.com/docs/grid-concepts/grouped-header",
             "headerRendering": false,
             "pinning": true,
             "reorder": true,
-            "resizing": "http://fancygrid.com/dashboards/staff/",
-            "selection": "http://fancygrid.com/samples/selection/selection",
-            "sorting": "http://fancygrid.com/samples/sorting/basic"
+            "resizing": "https://fancygrid.com/docs/grid-concepts/columns",
+            "selection": "https://fancygrid.com/docs/grid-concepts/selection",
+            "sorting": "https://fancygrid.com/docs/grid-concepts/sorting"
         },
         "rows": {
             "contextMenu": true,
@@ -80,10 +82,10 @@
             "dynamicRemove": true,
             "floating": false,
             "fullWidth": false,
-            "grouping": "http://fancygrid.com/dashboards/dealer/",
+            "grouping": "https://fancygrid.com/docs/grid-concepts/grouping",
             "numbering": "http://fancygrid.com/samples/columns/order-column",
             "reorder": true,
-            "selection": "http://fancygrid.com/samples/selection/selection",
+            "selection": "https://fancygrid.com/docs/grid-concepts/selection",
             "virtualization": false
         },
         "cells": {
