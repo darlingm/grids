@@ -13,11 +13,10 @@
             "link": "https://handsontable.com",
             "demo": "https://handsontable.com/demo"
         },
-        "price": "Free/$900+",
+        "price": "Free/$899+",
         "frameworks": [
             "Javascript",
             "React",
-            "Angular1",
             "Angular2",
             "Vue"
         ],
@@ -29,18 +28,18 @@
     },
     "features": {
         "animations": false,
-        "customIcons": "https://handsontable.com/docs/icon-pack",
+        "customIcons": "https://handsontable.com/docs/javascript-data-grid/icon-pack/",
         "customOverlays": null,
         "export": [
             "CSV"
         ],
-        "globalSearch": "https://handsontable.com/docs/searching-values",
-        "internationalisation": "https://handsontable.com/docs/internationalization-i18n",
+        "globalSearch": "https://handsontable.com/docs/javascript-data-grid/searching-values/",
+        "internationalisation": "https://handsontable.com/docs/javascript-data-grid/language/",
         "masterSlave": false,
         "pagination": false,
         "pivoting": false,
         "print": false,
-        "RTLSupport": false,
+        "RTLSupport": "https://handsontable.com/docs/javascript-data-grid/layout-direction/",
         "statusBar": false,
         "touchSupport": true,
         "virtualPagination": false,
@@ -49,40 +48,40 @@
             "aggregation": [
                 "Average"
             ],
-            "collapsible": "https://handsontable.com/docs/column-groups/#collapsible-headers",
-            "menu": "https://handsontable.com/docs/context-menu",
+            "collapsible": "https://handsontable.com/docs/javascript-data-grid/column-groups/#collapsible-headers",
+            "menu": "https://handsontable.com/docs/javascript-data-grid/context-menu/",
             "filterTypes": [
                 "Text",
                 "Number",
                 "Set"
             ],
-            "filtering": "https://handsontable.com/docs/column-filter",
-            "grouping": "https://handsontable.com/docs/column-groups",
+            "filtering": "https://handsontable.com/docs/javascript-data-grid/column-filter/",
+            "grouping": "https://handsontable.com/docs/javascript-data-grid/column-groups/",
             "headerRendering": "https://handsontable.com/docs/column-header",
-            "pinning": "https://handsontable.com/docs/column-freezing",
-            "reorder": "https://handsontable.com/docs/column-moving",
+            "pinning": "https://handsontable.com/docs/javascript-data-grid/column-freezing/",
+            "reorder": "https://handsontable.com/docs/javascript-data-grid/column-moving/",
             "resizing": "https://handsontable.com/docs/column-width",
-            "selection": "https://handsontable.com/docs/selection",
-            "sorting": "https://handsontable.com/docs/column-sorting"
+            "selection": "https://handsontable.com/docs/javascript-data-grid/selection/",
+            "sorting": "https://handsontable.com/docs/javascript-data-grid/column-sorting/"
         },
         "rows": {
-            "contextMenu": "https://handsontable.com/docs/context-menu",
+            "contextMenu": "https://handsontable.com/docs/javascript-data-grid/context-menu/",
             "dynamicHeight": "https://handsontable.com/docs/row-height",
             "dynamicInsert": "https://handsontable.com/docs/api/options/#allowinsertrow",
             "dynamicRemove": "https://handsontable.com/docs/api/options/#allowremoverow",
             "floating": "https://handsontable.com/docs/api/options/#fixedrowsbottom",
             "fullWidth": false,
-            "grouping": "https://handsontable.com/docs/api/nested-rows",
+            "grouping": "https://handsontable.com/docs/javascript-data-grid/row-parent-child/",
             "numbering": "https://handsontable.com/docs/row-header",
-            "reorder": "https://handsontable.com/docs/row-moving",
-            "selection": "https://handsontable.com/docs/selection",
-            "virtualization": "https://handsontable.com/docs/row-virtualization"
+            "reorder": "https://handsontable.com/docs/javascript-data-grid/row-moving/",
+            "selection": "https://handsontable.com/docs/javascript-data-grid/selection/",
+            "virtualization": "https://handsontable.com/docs/javascript-data-grid/row-virtualization/"
         },
         "cells": {
             "clipboard": true,
-            "customRendering": "https://handsontable.com/docs/cell-renderer/#registering-custom-cell-renderer",
-            "editing": "https://handsontable.com/docs/cell-editor",
-            "formula": "https://handsontable.com/docs/formula-calculation/#overview",
+            "customRendering": "https://handsontable.com/docs/javascript-data-grid/cell-renderer/",
+            "editing": "https://handsontable.com/docs/javascript-data-grid/cell-editor/",
+            "formula": "https://handsontable.com/docs/javascript-data-grid/formula-calculation/",
             "keyboardNavigation": [
                 "Arrows",
                 "Enter",
@@ -92,9 +91,9 @@
                 "End",
                 "UNDO/REDO"
             ],
-            "merge": "https://handsontable.com/docs/merge-cells",
-            "validation": "https://handsontable.com/docs/cell-validator",
-            "rangeSelection": "https://handsontable.com/docs/selection/#selecting-ranges",
+            "merge": "https://handsontable.com/docs/javascript-data-grid/merge-cells/",
+            "validation": "https://handsontable.com/docs/javascript-data-grid/cell-validator/",
+            "rangeSelection": "https://handsontable.com/docs/javascript-data-grid/selection/#selecting-ranges",
             "styling": true
         }
     }
