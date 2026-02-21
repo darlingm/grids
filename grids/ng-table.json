@@ -10,8 +10,8 @@
         "license": "BSD-3-Clause",
         "repository": "esvit/ng-table",
         "website": {
-            "link": "http://ng-table.com/",
-            "demo": "http://ng-table.com/"
+            "link": "https://github.com/esvit/ng-table",
+            "demo": "https://github.com/esvit/ng-table/blob/master/demo-site/index.html"
         },
         "price": "Free",
         "frameworks": [
@@ -30,7 +30,7 @@
         "globalSearch": false,
         "internationalisation": null,
         "masterSlave": false,
-        "pagination": "http://ng-table.com/#/pagination/demo-pager-basic",
+        "pagination": "https://github.com/esvit/ng-table/blob/master/demo-site/views/pagination/demo-pager-basic.html",
         "pivoting": false,
         "print": false,
         "RTLSupport": null,
@@ -48,14 +48,14 @@
                 "Set",
                 "Custom"
             ],
-            "filtering": "http://ng-table.com/#/filtering/demo-filtering-basic",
+            "filtering": "https://github.com/esvit/ng-table/blob/master/demo-site/views/filtering/demo-filtering-basic.html",
             "grouping": false,
             "headerRendering": false,
             "pinning": false,
-            "reorder": "http://ng-table.com/#/columns/demo-reordering",
+            "reorder": "https://github.com/esvit/ng-table/blob/master/demo-site/views/columns/demo-reordering.html",
             "resizing": false,
             "selection": false,
-            "sorting": "http://ng-table.com/#/sorting/demo-sorting-basic"
+            "sorting": "https://github.com/esvit/ng-table/blob/master/demo-site/views/sorting/demo-sorting-basic.html"
         },
         "rows": {
             "contextMenu": false,
@@ -64,7 +64,7 @@
             "dynamicRemove": true,
             "floating": false,
             "fullWidth": true,
-            "grouping": "http://ng-table.com/#/grouping/demo-grouping-basic",
+            "grouping": "https://github.com/esvit/ng-table/blob/master/demo-site/views/grouping/demo-grouping-basic.html",
             "numbering": false,
             "reorder": false,
             "selection": false,
@@ -72,8 +72,8 @@
         },
         "cells": {
             "clipboard": false,
-            "customRendering": "http://ng-table.com/#/formatting/demo-cell-values",
-            "editing": "http://ng-table.com/#/editing/demo-inline",
+            "customRendering": "https://github.com/esvit/ng-table/blob/master/demo-site/views/formatting/demo-cell-values.html",
+            "editing": "https://github.com/esvit/ng-table/blob/master/demo-site/views/editing/demo-inline.html",
             "formula": false,
             "keyboardNavigation": null,
             "merge": false,
