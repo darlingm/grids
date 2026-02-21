@@ -5,7 +5,9 @@
   "scripts": {
     "compile": "babel src -d  --out-dir es5  --presets es2015",
     "test": "npm run compile && node es5/test.js",
-    "render": "npm run compile && node es5/render.js"
+    "render": "npm run compile && node es5/render.js",
+    "verify:fields": "node scripts/generate-field-checklist.js",
+    "verify:links": "node scripts/validate-grid-links.js"
   },
   "repository": {
     "type": "git",
